@@ -1,5 +1,7 @@
 ## Description
 
+Checks contrast of color grades with a difference of 40 and 50 grades for WCAG 2.0 AA conformance.
+ 
 ### Instructions:
 * If pulling down for the first time, be sure to run `npm install`!
 
