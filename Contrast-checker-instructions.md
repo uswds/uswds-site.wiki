@@ -5,7 +5,7 @@ Checks contrast of color grades with a difference of 40 and 50 grades for WCAG 2
 ### Instructions:
 * If pulling down for the first time, be sure to run `npm install`!
 
-#### See all failing contrasts between grades in the same color family for all color families
+#### See all failing contrasts between grades within the same color family for all color families
 * `npm run check-contrast -- --c` 
 
 #### See all failing contrasts between grades in all color families
